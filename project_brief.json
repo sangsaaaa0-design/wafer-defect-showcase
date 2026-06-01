@@ -1,0 +1,66 @@
+{
+  "project_name": "wafer_defect_benchmark",
+  "dataset": "LSWMD 8-class subset",
+  "seed": 42,
+  "classes": [
+    "Center",
+    "Donut",
+    "Edge-Loc",
+    "Edge-Ring",
+    "Loc",
+    "Random",
+    "Scratch",
+    "Near-full"
+  ],
+  "excluded_from_main_classifier": [
+    "none",
+    "empty",
+    "unlabeled"
+  ],
+  "split_rule": "group split by lotName",
+  "leakage_check": {
+    "train_val_lot_overlap": 0,
+    "train_test_lot_overlap": 0,
+    "val_test_lot_overlap": 0
+  },
+  "final_model": {
+    "name": "HybridRandomForestOOF",
+    "test_accuracy": 0.9248385202583675,
+    "test_macro_f1": 0.9021627203580189
+  },
+  "model_comparison_test": [
+    {
+      "name": "HybridRandomForestOOF",
+      "accuracy": 0.9248385202583675,
+      "macro_f1": 0.9021627203580189
+    },
+    {
+      "name": "RandomForest",
+      "accuracy": 0.8995889606576629,
+      "macro_f1": 0.8726597000113543
+    },
+    {
+      "name": "ExtraTrees",
+      "accuracy": 0.8964572323350949,
+      "macro_f1": 0.853906150861028
+    },
+    {
+      "name": "SmallCNN64OOF",
+      "accuracy": 0.7878254061460168,
+      "macro_f1": 0.6663688356133699
+    }
+  ],
+  "notable_class_findings": {
+    "Scratch": "Improved by skeleton-based line features and CNN confidence; best overall balanced result is in the hybrid.",
+    "Loc": "Improved with center-distance and geometry-aware features.",
+    "Edge-Loc": "Improved overall, though the best single class recall can still come from a tree baseline."
+  },
+  "recommended_grounding_files": [
+    "GPT_HANDOFF.md",
+    "reports/experiment_results.csv",
+    "reports/summary.md",
+    "reports/selection_summary.json",
+    "artifacts/processed/preprocess_summary.json",
+    "artifacts/models/small_cnn_oof/ensemble_summary.json"
+  ]
+}

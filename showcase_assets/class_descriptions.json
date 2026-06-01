@@ -1,0 +1,10 @@
+{
+  "Center": "Defects clustered near the wafer center.",
+  "Donut": "Ring-like pattern around the center, leaving the middle relatively clear.",
+  "Edge-Loc": "Localized defect cluster near the wafer edge.",
+  "Edge-Ring": "Defects arranged as a ring around the wafer boundary.",
+  "Loc": "Localized defect cluster away from a full edge ring.",
+  "Random": "Scattered defects without a strong geometric pattern.",
+  "Scratch": "Long, thin, line-like defect structure.",
+  "Near-full": "Defects cover almost the entire valid wafer region."
+}

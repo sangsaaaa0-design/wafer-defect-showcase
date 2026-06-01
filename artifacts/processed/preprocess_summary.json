@@ -1,0 +1,50 @@
+{
+  "feature_count": 56,
+  "group_overlap": {
+    "train_test": 0,
+    "train_val": 0,
+    "val_test": 0
+  },
+  "image_channels": [
+    "valid_mask",
+    "defect_mask",
+    "edge_distance",
+    "center_distance"
+  ],
+  "image_size": 64,
+  "lot_count": 8047,
+  "sample_count": 25519,
+  "seed": 42,
+  "split_class_counts": {
+    "test": {
+      "Center": 861,
+      "Donut": 104,
+      "Edge-Loc": 1071,
+      "Edge-Ring": 1884,
+      "Loc": 719,
+      "Near-full": 28,
+      "Random": 204,
+      "Scratch": 238
+    },
+    "train": {
+      "Center": 2597,
+      "Donut": 329,
+      "Edge-Loc": 3042,
+      "Edge-Ring": 5750,
+      "Loc": 2130,
+      "Near-full": 88,
+      "Random": 471,
+      "Scratch": 705
+    },
+    "val": {
+      "Center": 836,
+      "Donut": 122,
+      "Edge-Loc": 1076,
+      "Edge-Ring": 2046,
+      "Loc": 744,
+      "Near-full": 33,
+      "Random": 191,
+      "Scratch": 250
+    }
+  }
+}

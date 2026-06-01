@@ -1,0 +1,100 @@
+{
+  "hero_samples": [
+    "lot36710__16",
+    "lot17181__5",
+    "lot45747__18",
+    "lot14262__3",
+    "lot8006__13",
+    "lot15128__5"
+  ],
+  "class_examples": {
+    "Center": [
+      "lot36710__16",
+      "lot36809__8",
+      "lot33063__13",
+      "lot32971__25",
+      "lot36718__22"
+    ],
+    "Donut": [
+      "lot17181__5",
+      "lot17192__13",
+      "lot17184__25",
+      "lot17184__13",
+      "lot17181__7"
+    ],
+    "Edge-Loc": [
+      "lot45747__18",
+      "lot45342__8",
+      "lot6220__7",
+      "lot5917__11",
+      "lot45889__15"
+    ],
+    "Edge-Ring": [
+      "lot14262__3",
+      "lot14928__22",
+      "lot15009__7",
+      "lot15009__6",
+      "lot15009__5"
+    ],
+    "Loc": [
+      "lot8006__13",
+      "lot8006__11",
+      "lot7939__10",
+      "lot8006__10",
+      "lot7939__15"
+    ],
+    "Random": [
+      "lot15128__5",
+      "lot15128__12",
+      "lot15128__1",
+      "lot2426__21",
+      "lot2426__16"
+    ],
+    "Scratch": [
+      "lot25465__3",
+      "lot46990__4",
+      "lot21441__25",
+      "lot22596__8",
+      "lot11405__22"
+    ],
+    "Near-full": [
+      "lot47258__10",
+      "lot45575__21",
+      "lot45411__14",
+      "lot44395__18",
+      "lot44181__5"
+    ]
+  },
+  "interesting_errors": {
+    "Scratch_to_Loc": "lot46883__10",
+    "Edge-Loc_to_Edge-Ring": "lot44803__11",
+    "Loc_to_Center": "lot45635__13"
+  },
+  "presentation_sequence": [
+    {
+      "title": "Strong Showcase Example",
+      "sample_id": "lot36710__16",
+      "note": "Start with a clean, high-confidence prediction to establish trust."
+    },
+    {
+      "title": "Scratch Pattern",
+      "sample_id": "lot25465__3",
+      "note": "Use this case to explain why line-like skeleton features matter."
+    },
+    {
+      "title": "Scratch vs Loc Confusion",
+      "sample_id": "lot46883__10",
+      "note": "Show that even strong models still struggle on fine-grained edge cases."
+    },
+    {
+      "title": "Edge-Loc Example",
+      "sample_id": "lot45747__18",
+      "note": "Use this to explain edge-aware features and localization near the wafer boundary."
+    },
+    {
+      "title": "Rare Class Example",
+      "sample_id": "lot17181__5",
+      "note": "Mention that donut-like cases are rarer and therefore harder to learn robustly."
+    }
+  ]
+}

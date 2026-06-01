@@ -1,0 +1,7 @@
+{
+  "best_model_selected_by_val_macro_f1": "HybridRandomForestOOF",
+  "best_model_test_accuracy": 0.9248385202583675,
+  "best_model_test_macro_f1": 0.9021627203580189,
+  "image_size": 64,
+  "seed": 42
+}

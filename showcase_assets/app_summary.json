@@ -1,0 +1,61 @@
+{
+  "selected_best_model": "HybridRandomForestOOF",
+  "test_metrics": [
+    {
+      "model": "HybridRandomForestOOF",
+      "split": "test",
+      "accuracy": 0.9248385202583675,
+      "macro_f1": 0.9021627203580188,
+      "recall_Center": 0.9779326364692218,
+      "recall_Donut": 0.7884615384615384,
+      "recall_Edge-Loc": 0.9047619047619048,
+      "recall_Edge-Ring": 0.9846072186836518,
+      "recall_Loc": 0.8150208623087621,
+      "recall_Random": 0.8970588235294118,
+      "recall_Scratch": 0.7605042016806722,
+      "recall_Near-full": 0.9642857142857144
+    },
+    {
+      "model": "RandomForest",
+      "split": "test",
+      "accuracy": 0.8995889606576629,
+      "macro_f1": 0.8726597000113543,
+      "recall_Center": 0.975609756097561,
+      "recall_Donut": 0.7403846153846154,
+      "recall_Edge-Loc": 0.8776844070961718,
+      "recall_Edge-Ring": 0.975583864118896,
+      "recall_Loc": 0.7663421418636995,
+      "recall_Random": 0.8725490196078431,
+      "recall_Scratch": 0.6050420168067226,
+      "recall_Near-full": 1.0
+    },
+    {
+      "model": "ExtraTrees",
+      "split": "test",
+      "accuracy": 0.8964572323350949,
+      "macro_f1": 0.853906150861028,
+      "recall_Center": 0.9872241579558652,
+      "recall_Donut": 0.75,
+      "recall_Edge-Loc": 0.911297852474323,
+      "recall_Edge-Ring": 0.9766454352441614,
+      "recall_Loc": 0.7273991655076495,
+      "recall_Random": 0.9068627450980392,
+      "recall_Scratch": 0.4243697478991596,
+      "recall_Near-full": 0.9642857142857144
+    },
+    {
+      "model": "SmallCNN64OOF",
+      "split": "test",
+      "accuracy": 0.7878254061460168,
+      "macro_f1": 0.6663688356133699,
+      "recall_Center": 0.8908246225319396,
+      "recall_Donut": 0.971153846153846,
+      "recall_Edge-Loc": 0.7441643323996265,
+      "recall_Edge-Ring": 0.9495753715498938,
+      "recall_Loc": 0.2406119610570236,
+      "recall_Random": 0.8872549019607843,
+      "recall_Scratch": 0.8025210084033614,
+      "recall_Near-full": 0.9285714285714286
+    }
+  ]
+}
